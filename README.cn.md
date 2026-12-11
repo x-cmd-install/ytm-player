@@ -38,7 +38,7 @@ x install ytm-player
 
 ## 流行度
 
-- **Star**: 577 · **Fork**: 53 · **开放 issue**: 103 · **贡献者**: 26
+- **Star**: 578 · **Fork**: 53 · **开放 issue**: 103 · **贡献者**: 26
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install ytm-player
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 14 | 0 | 2 | 4 | 15 |
-| last60d | 2026-10-11 | 2 | 32 | 0 | 10 | 7 | 41 |
-| 90d | 2026-09-11 | 2 | 37 | 1 | 16 | 8 | 43 |
-| last180d | 2026-06-13 | 6 | 78 | 1 | 34 | 9 | 221 |
-| 360d | 2025-12-15 | 34 | 108 | 1 | 94 | 9 | 673 |
-| last720d | 2024-12-20 | 34 | 108 | 1 | 94 | 9 | 703 |
+| 30d | 2026-11-11 | 1 | 14 | 0 | 2 | 4 | 15 |
+| last60d | 2026-10-12 | 2 | 32 | 0 | 10 | 7 | 41 |
+| 90d | 2026-09-12 | 2 | 37 | 1 | 16 | 8 | 43 |
+| last180d | 2026-06-14 | 6 | 78 | 1 | 34 | 9 | 221 |
+| 360d | 2025-12-16 | 34 | 108 | 1 | 94 | 9 | 673 |
+| last720d | 2024-12-21 | 34 | 108 | 1 | 94 | 9 | 703 |
 
 ## Release 资产
 
@@ -61,6 +61,10 @@ x install ytm-player
 |------|-----:|----------|
 | [ytm_player-2.3.0-py3-none-any.whl](https://github.com/peternaame-boop/ytm-player/releases/download/v2.3.0/ytm_player-2.3.0-py3-none-any.whl) | 352.6 KiB | `other` |
 | [ytm_player-2.3.0.tar.gz](https://github.com/peternaame-boop/ytm-player/releases/download/v2.3.0/ytm_player-2.3.0.tar.gz) | 2.1 MiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ytm-player) 上共有 **12** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
 
 ## 改进这些数据
 
@@ -71,4 +75,4 @@ ytm-player 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:47:21Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:17:19Z._
