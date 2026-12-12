@@ -38,7 +38,7 @@ Total: **60,615** lines of code across **287** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 578 · **Forks**: 53 · **Open issues**: 103 · **Contributors**: 26
+- **Stars**: 580 · **Forks**: 53 · **Open issues**: 103 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **60,615** lines of code across **287** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 14 | 0 | 2 | 4 | 15 |
-| last60d | 2026-10-12 | 2 | 32 | 0 | 10 | 7 | 41 |
-| 90d | 2026-09-12 | 2 | 37 | 1 | 16 | 8 | 43 |
-| last180d | 2026-06-14 | 6 | 78 | 1 | 34 | 9 | 221 |
-| 360d | 2025-12-16 | 34 | 108 | 1 | 94 | 9 | 673 |
-| last720d | 2024-12-21 | 34 | 108 | 1 | 94 | 9 | 703 |
+| 30d | 2026-11-12 | 1 | 14 | 0 | 2 | 4 | 15 |
+| last60d | 2026-10-13 | 2 | 32 | 0 | 10 | 7 | 41 |
+| 90d | 2026-09-13 | 2 | 36 | 1 | 16 | 8 | 43 |
+| last180d | 2026-06-15 | 6 | 78 | 1 | 34 | 9 | 221 |
+| 360d | 2025-12-17 | 34 | 108 | 1 | 94 | 9 | 673 |
+| last720d | 2024-12-22 | 34 | 108 | 1 | 94 | 9 | 703 |
 
 ## Release assets
 
@@ -61,10 +61,6 @@ Total: **60,615** lines of code across **287** files in the top 5 languages.
 |-------|-----:|--------|
 | [ytm_player-2.3.0-py3-none-any.whl](https://github.com/peternaame-boop/ytm-player/releases/download/v2.3.0/ytm_player-2.3.0-py3-none-any.whl) | 352.6 KiB | `other` |
 | [ytm_player-2.3.0.tar.gz](https://github.com/peternaame-boop/ytm-player/releases/download/v2.3.0/ytm_player-2.3.0.tar.gz) | 2.1 MiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/ytm-player). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -75,4 +71,4 @@ Install metadata for ytm-player lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:17:19Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:21:26Z._
