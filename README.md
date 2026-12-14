@@ -14,15 +14,15 @@ x install ytm-player
 
 ## Code insight
 
-Total: **60,615** lines of code across **287** files in the top 5 languages.
+Total: **60,691** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 60,258 | 3,189 | 13,672 | 264 |
+| Python | 60,334 | 3,188 | 13,683 | 264 |
 | Nix | 190 | 11 | 10 | 1 |
 | Toml | 130 | 29 | 14 | 1 |
 | Svg | 37 | 0 | 0 | 2 |
-| Markdown | 0 | 1,715 | 729 | 19 |
+| Markdown | 0 | 1,719 | 733 | 19 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **60,615** lines of code across **287** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.3.0` (2026-11-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-13
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 580 · **Forks**: 53 · **Open issues**: 104 · **Contributors**: 26
+- **Stars**: 581 · **Forks**: 54 · **Open issues**: 105 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 108 · **Open PRs**: 1 · **Closed issues**: 94 · **Open issues**: 10 · **Commits**: 703
+- **Releases**: 34 · **Merged PRs**: 109 · **Open PRs**: 2 · **Closed issues**: 95 · **Open issues**: 10 · **Commits**: 705
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 14 | 0 | 2 | 5 | 15 |
-| last60d | 2026-10-14 | 2 | 32 | 0 | 10 | 8 | 41 |
-| 90d | 2026-09-14 | 2 | 36 | 1 | 16 | 9 | 43 |
-| last180d | 2026-06-16 | 6 | 78 | 1 | 34 | 10 | 210 |
-| 360d | 2025-12-18 | 34 | 108 | 1 | 94 | 10 | 673 |
-| last720d | 2024-12-23 | 34 | 108 | 1 | 94 | 10 | 703 |
+| 30d | 2026-11-14 | 1 | 15 | 1 | 3 | 5 | 16 |
+| last60d | 2026-10-15 | 2 | 33 | 1 | 11 | 8 | 42 |
+| 90d | 2026-09-15 | 2 | 37 | 2 | 14 | 9 | 44 |
+| last180d | 2026-06-17 | 6 | 79 | 2 | 35 | 10 | 211 |
+| 360d | 2025-12-19 | 34 | 109 | 2 | 95 | 10 | 674 |
+| last720d | 2024-12-24 | 34 | 109 | 2 | 95 | 10 | 705 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for ytm-player lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:39:11Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:17:19Z._
