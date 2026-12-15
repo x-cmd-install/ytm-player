@@ -38,7 +38,7 @@ Total: **60,691** lines of code across **287** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 581 · **Forks**: 54 · **Open issues**: 105 · **Contributors**: 26
+- **Stars**: 581 · **Forks**: 53 · **Open issues**: 105 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **60,691** lines of code across **287** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 15 | 1 | 3 | 5 | 16 |
-| last60d | 2026-10-15 | 2 | 33 | 1 | 11 | 8 | 42 |
-| 90d | 2026-09-15 | 2 | 37 | 2 | 14 | 9 | 44 |
-| last180d | 2026-06-17 | 6 | 79 | 2 | 35 | 10 | 211 |
-| 360d | 2025-12-19 | 34 | 109 | 2 | 95 | 10 | 674 |
-| last720d | 2024-12-24 | 34 | 109 | 2 | 95 | 10 | 705 |
+| 30d | 2026-11-15 | 1 | 15 | 1 | 3 | 5 | 16 |
+| last60d | 2026-10-16 | 2 | 33 | 1 | 11 | 8 | 42 |
+| 90d | 2026-09-16 | 2 | 37 | 2 | 14 | 9 | 44 |
+| last180d | 2026-06-18 | 6 | 79 | 2 | 35 | 10 | 211 |
+| 360d | 2025-12-20 | 34 | 109 | 2 | 95 | 10 | 674 |
+| last720d | 2024-12-25 | 34 | 109 | 2 | 95 | 10 | 705 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for ytm-player lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:17:19Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:38:06Z._
