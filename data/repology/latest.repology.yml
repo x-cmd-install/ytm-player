@@ -152,3 +152,27 @@
     - MIT
   categories:
     - media-sound
+- repo: vaur
+  srcname: ytm-player
+  binname: ytm-player
+  visiblename: ytm-player
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: newest
+  summary: A full-featured YouTube Music TUI client with vim-style navigation
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: ytm-player-git
+  binname: ytm-player-git
+  visiblename: ytm-player-git
+  version: 2.3.0
+  origversion: 2.3.0-1
+  status: rolling
+  summary: A full-featured YouTube Music TUI client with vim-style navigation
+  maintainers:
+    - pnaame@aur
+  licenses:
+    - MIT
